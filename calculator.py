@@ -9,3 +9,8 @@ def multiply(a, b):
 
     def test_multiply(self):
         self.assertEqual(multiply(4, 3), 12)
+
+    def divide(a, b):
+       if b == 0:
+        raise ValueError("ห้ามหารด้วยศูนย์")
+    return a / b
